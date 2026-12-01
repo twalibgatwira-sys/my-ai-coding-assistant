@@ -1,0 +1,5 @@
+print("Welcome to my AI coding assistant")
+print("I am your personal codinng helper.")
+name=input("Whats your name?")
+print("Hello",name)
+print("Lets start coding together!")
