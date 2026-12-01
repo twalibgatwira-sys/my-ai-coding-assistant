@@ -1,7 +1,7 @@
 print("Welcome to my AI coding assistant")
 print("I am your personal codinng helper.")
 name=input("Whats your name?")
-print("Helloimport time
+
 import sys
 
 def typing_effect(text, speed=0.04):
@@ -33,3 +33,4 @@ while True:
     else:
         typing_effect("I don't know that yet. Teach me!")",name)
 print("Lets start coding together!")
+
